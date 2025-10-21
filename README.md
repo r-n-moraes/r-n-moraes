@@ -7,7 +7,7 @@ Possuo sólida e comprovada experiência no desenvolvimento e entrega de soluç�
 - 📜  Desenvolvedor FullStack com Inglês avançado;
 - 🌱 Sempre aprendendo e explorando as soluções mais adequadas ao cliente.
 
-## 🧰 Tecnologias e Conteúdos Abordados que serão abordados
+## 🧰 Tecnologias e Conteúdos Abordados 
 - React: Projetos e tutoriais sobre a biblioteca JavaScript para construção de interfaces de usuário.
 - Node.js: Desenvolvimento de servidores e APIs utilizando JavaScript no backend.
 - Next.js: Framework React para renderização do lado do servidor (SSR) e geração de sites estáticos.
